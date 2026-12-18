@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  .btn { @apply inline-block rounded-full bg-sky-500 px-5 py-2 font-bold text-white focus-visible:outline focus-visible:outline-4 focus-visible:outline-yellow-300; }
+  .card { @apply rounded-3xl bg-white p-5 text-center shadow-[0_6px_0_rgba(0,0,0,.12)] dark:bg-[#2a2745]; }
+  .tile { @apply rounded-2xl bg-white p-3 text-5xl shadow-[0_4px_0_rgba(0,0,0,.12)] dark:bg-[#2a2745]; }
+  .tile small { @apply block text-lg; }
+  .inp { @apply mt-1 w-full rounded-2xl border-[3px] border-violet-400 bg-white px-3 py-2 text-[#2b2d42] dark:bg-[#2a2745] dark:text-[#fff7e0]; }
+  .note { @apply rounded-2xl bg-yellow-100 px-4 py-2 text-sm text-yellow-900; }
+}
